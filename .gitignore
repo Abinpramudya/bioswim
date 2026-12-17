@@ -1,0 +1,5 @@
+.agents/
+UI_UX_REDESIGN_SPEC.md
+__pycache__/
+*.pyc
+.DS_Store
